@@ -1,290 +1,339 @@
 ---
 name: game-mechanics
 description: >
-  A pattern library of 20 game mechanics that make games fun, converted from
-  "Game Mechanics That Make Games Fun" by @gognaa (shared by Dip, 2026-12-29).
-  Use when designing or building a game, a game-like experience, a gamified
+  Twenty time-tested game mechanics and how to build each one. Use when
+  designing or building a game, a game-like experience, or a gamified
   product surface, or when a build needs a specific engagement mechanic:
-  risk/reward routing, press-your-luck banking, combos, perfect timing,
+  risk and reward, press-your-luck banking, combo meters, perfect timing,
   pick-one-of-three upgrades, synergy, hard counters, shared resources,
-  telegraphed danger, power spikes, comeback help, closing space, near-miss
-  feedback, instant retry, surprise rewards, racing your ghost, hidden
-  shortcuts, tension and release, world-opening tools, colliding systems.
-  Each mechanic has a build recipe, an example game, the common mistake, and
-  a ready instruction. Pick mechanics by the feeling the moment needs, stack
-  two or three per loop, and never fake the feedback numbers.
+  telegraphed danger, power spikes, comeback help, shrinking arenas,
+  near-miss feedback, instant retry, surprise rewards, racing your ghost,
+  hidden shortcuts, tension and release, world-opening tools, and systems
+  that collide. Each entry covers what the mechanic does, how to build it,
+  a well-known game that uses it, the mistake that ruins it, and a short
+  instruction you can hand straight to a builder. Choose mechanics by the
+  feeling the moment needs, combine two or three per core loop, and keep
+  every feedback number honest.
 metadata:
-  source: "@gognaa, Game Mechanics That Make Games Fun (20 pp., shared 2026-12-29)"
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Game Mechanics That Make Games Fun
 
-Twenty proven mechanics. Each entry: what it is, how to build it, where it
-was seen working, the common mistake, and a ready-to-use build instruction.
+A working library of twenty mechanics that reliably make games engaging.
+Every entry follows the same shape: what the mechanic is, a recipe for
+building it, a famous example, the error that breaks it, and a ready-made
+instruction for whoever is doing the building.
 
-How to use this skill:
-- Start from the feeling you need (tension, mastery, greed, hope, flow) and
-  pick the mechanic that manufactures it.
-- Stack two or three per game loop; one mechanic alone rarely carries a game.
-- Every mechanic has a stated common mistake. Treat it as a fence, not advice.
-- Feedback numbers are always real. The moment a near miss or a reward is
-  faked, players stop trusting everything else.
+Working notes:
+- Begin with the emotion you want the player to feel: suspense, pride,
+  greed, relief, momentum. Then pick the mechanic that produces it.
+- One mechanic rarely carries a whole game. Layer two or three into the
+  core loop and let them interact.
+- The common mistake in each entry is the fastest way to kill that
+  mechanic. Treat it as a hard rule.
+- Never fudge feedback. The moment a player catches a rigged near miss or
+  an inflated reward, every other number in the game becomes suspect.
 
 ## 1. Risk and Reward
-Make the dangerous choice pay more than the safe one. Players scare
-themselves, and they enjoy it.
-- Build: give a safe option anyone can finish the slow way; put the prize
-  next to the danger, in the same place; show both routes before the choice.
-- Seen in: Burnout. Driving into oncoming traffic fills your boost.
-- Mistake: paying so much for the risk that the safe route is never worth it.
-- Instruction: Add a risky route beside every safe one. Faster, about three
-  times the reward. Make the danger visible before the player commits.
+Players love a gamble they chose themselves. Put a safe path and a
+dangerous path side by side, and pay the dangerous one far better.
+- Recipe: the safe route always works, just slowly. The risky route sits
+  in plain sight next to it, with the danger obvious before anyone commits.
+- Example: Burnout, where driving into oncoming traffic is how you fill
+  your boost meter.
+- Ruins it: paying the risky route so much more that the safe route is
+  never a real option.
+- Build instruction: Beside every safe route, place a faster route worth
+  roughly triple the reward. Show the hazard clearly before the player
+  enters it.
 
 ## 2. Press Your Luck
-Let players keep what they have, or bet all of it on one more step.
-- Build: grow the pot, each step worth more than the last; let them bank at
-  any time with one always-available button; a slip takes everything.
-- Seen in: Tony Hawk's Pro Skater. Land the combo and it counts; bail and it
-  is gone.
-- Mistake: banking automatically. You just removed the decision.
-- Instruction: Add an unbanked score that grows faster with every success.
-  The player can bank it at any moment. If they get hit first, they lose all
-  of it.
+Give the player a growing pile of winnings and a standing choice: walk
+away with it, or risk the whole pile on the next attempt.
+- Recipe: each success adds more than the one before. Banking is always
+  one press away. One failure before banking wipes the pile out.
+- Example: Tony Hawk's Pro Skater, where a combo only counts if you land
+  it; bail and the points vanish.
+- Ruins it: banking automatically for the player. That deletes the
+  decision, and the decision is the entire mechanic.
+- Build instruction: Track an unbanked score that accelerates with each
+  success. Let the player bank it at any moment. Getting hit before
+  banking loses all of it.
 
 ## 3. The Combo Meter
-Reward players for not stopping. A timer runs down, every hit fills it back
-up and raises the multiplier.
-- Build: start a short timer (begin with 2 seconds, tune from there); refill
-  it on every hit and raise the multiplier at the same time; make the streak
-  loud: bigger numbers, brighter colors, higher notes.
-- Seen in: Devil May Cry. Style rank climbs with variety, falls when hit.
-- Mistake: letting one repeated move keep the combo alive forever.
-- Instruction: Add a combo meter. Each hit raises the multiplier and refills
-  a 2 second timer. When it runs out, the combo ends. Raise the pitch of the
-  hit sound with each step.
+String actions together without a pause and the game pays you more for
+each link in the chain.
+- Recipe: a short countdown starts on the first hit. Every further hit
+  resets the countdown and steps the multiplier up. Sell the streak with
+  escalating numbers, color, and sound.
+- Example: Devil May Cry, where your style rank climbs as you vary your
+  attacks and drops when you take a hit.
+- Ruins it: allowing a single spammed move to keep the chain alive
+  indefinitely.
+- Build instruction: Add a combo meter with a two-second decay timer.
+  Each hit raises the multiplier and refills the timer; when the timer
+  empties, the combo ends. Raise the pitch of the hit sound as the
+  multiplier climbs.
 
 ## 4. Perfect Timing
-Give a much bigger reward for pressing at exactly the right moment.
-- Build: make normal timing work (beginners still need a good result); add a
-  small perfect window, 80 to 120 ms, then playtest; celebrate it with a
-  flash, a sound, and a clear bonus.
-- Seen in: Sekiro. Deflect just as the blade lands and the enemy loses
-  balance.
-- Mistake: hiding the cue. Players cannot time what they cannot see or hear.
-- Instruction: Add a perfect window of 100 ms to the main action. Hitting it
-  gives triple the effect, a flash, and its own sound. Normal timing still
-  works.
+An action performed at the exact right instant pays out far beyond the
+same action performed a beat early or late.
+- Recipe: ordinary timing must still produce a decent result. Layer a
+  narrow perfection window on top, roughly 80 to 120 milliseconds, and
+  mark a perfect hit with an unmistakable flash, sound, and bonus.
+- Example: Sekiro, where deflecting at the moment a blade lands breaks
+  the enemy's posture.
+- Ruins it: no readable cue. Players cannot time a window they cannot
+  see or hear coming.
+- Build instruction: Add a 100-millisecond perfect window to the primary
+  action. A perfect hit deals triple effect with its own flash and sound.
+  Normal timing keeps working at normal value.
 
 ## 5. Pick One of Three
-Offer three good upgrades and let players take one. Every run becomes their
-own.
-- Build: offer three, keep one (more than three slows the game); make them
-  change the play, prefer new behavior over small number bumps; pause the
-  action so they can think.
-- Seen in: Slay the Spire. Most fights end with a choice of three cards.
-- Mistake: one option that is always the best. Then it is not a choice.
-- Instruction: After each level, pause and show three random upgrades. The
-  player keeps one. Each changes how they play. Never show three of the same
-  type.
+At a natural break, present three appealing upgrades and let the player
+keep exactly one. The run becomes theirs.
+- Recipe: three choices, no more, or the pause drags. Prefer upgrades
+  that change how the game plays over upgrades that only nudge a number.
+  Freeze the action while they decide.
+- Example: Slay the Spire, where most victories end with a choice among
+  three cards.
+- Ruins it: one choice that is correct every time. A solved choice is not
+  a choice.
+- Build instruction: After each stage, pause and offer three random
+  upgrades; the player keeps one. Each upgrade changes play style. Never
+  offer three of the same category.
 
 ## 6. Synergy
-Let two weak things become something ridiculous together. Players feel like
-they broke the game.
-- Build: give every item a tag (fire, oil, coins, speed); make items react
-  to tags ("fire does more to anything oily"); let a few combos go wild, the
-  best stories come from these.
-- Seen in: Balatro. Some jokers add to your score, others multiply it.
-- Mistake: balancing until nothing is ever overpowered.
-- Instruction: Give every upgrade one or two tags. Make at least a third of
-  the upgrades react to other tags. Multiply some effects instead of only
-  adding them.
+Individually modest items become absurd in combination, and the player
+feels like they outsmarted the designer.
+- Recipe: tag everything (fire, oil, currency, speed). Write rules that
+  make tags interact, such as fire effects growing against oily targets.
+  Let a handful of combinations run genuinely wild; those become the
+  stories players tell.
+- Example: Balatro, where some jokers add to your score and others
+  multiply it, and stacking the two kinds explodes the total.
+- Ruins it: tuning every combination down to fairness. A synergy system
+  with no spikes is just arithmetic.
+- Build instruction: Give every upgrade one or two tags. Make at least a
+  third of upgrades react to other tags. Include multipliers, not only
+  flat additions.
 
 ## 7. Hard Counters
-Make every strong thing weak to something else, so players keep adapting.
-- Build: start with three types, each beats one and loses to one; make the
-  counter obvious, shape and color should say it instantly; mix them
-  together, one type alone is solved, two is a puzzle.
-- Seen in: Pokemon. Water beats Fire, Fire beats Grass, Grass beats Water.
-- Mistake: counters so strong the fight is decided before it starts.
-- Instruction: Create three enemy types that counter each other in a loop,
-  each with a clear shape. Spawn mixed groups so no single weapon solves
-  every fight.
+Every powerful option has something it cannot handle, so no single
+strategy stays correct forever.
+- Recipe: begin with a triangle of three types, each strong against one
+  and weak against another. Signal type through silhouette and color so
+  recognition is instant. Field mixed groups, because a single-type
+  encounter is already solved.
+- Example: Pokemon, where Water beats Fire, Fire beats Grass, and Grass
+  beats Water.
+- Ruins it: counters so dominant that the outcome is settled before the
+  encounter begins.
+- Build instruction: Create three enemy types in a counter loop, each
+  with a distinct shape and color. Spawn them in mixed groups so no one
+  weapon clears every fight.
 
 ## 8. One Resource, Two Uses
-Make players spend the same resource on two things they badly need.
-- Build: merge two resources (healing and special attacks work well); keep
-  it scarce, they should rarely afford both; earn it by playing well, not by
-  waiting.
-- Seen in: Hollow Knight. Soul heals you or casts spells, earned by
-  attacking.
-- Mistake: refilling it for free over time. Players will just hide and wait.
-- Instruction: Use one energy bar for both healing and special attacks.
-  Hitting enemies refills it. Tune it so the player can usually afford only
-  one of the two.
+Force a choice by making one scarce resource feed two things the player
+desperately wants.
+- Recipe: fuse two meters into one; healing and special attacks are a
+  classic pairing. Keep supply tight enough that both is rarely
+  affordable. Replenish through skilled play, never through waiting.
+- Example: Hollow Knight, where Soul powers both healing and spells and
+  is earned by striking enemies.
+- Ruins it: passive regeneration. Players will retreat and idle until the
+  meter refills.
+- Build instruction: Run healing and special attacks off a single energy
+  bar refilled by landing hits. Tune supply so the player can typically
+  afford one use, not both.
 
 ## 9. Telegraphed Danger
-Warn players before every attack. When they get hit, they blame themselves
-and try again.
-- Build: wind up with a clear pose for about half a second; strike fast, the
-  attack itself can be quick; leave an opening, the recovery is the player's
-  turn.
-- Seen in: Punch-Out!! Every opponent gives away the punch before throwing
-  it.
-- Mistake: using the same wind-up for two different attacks too early.
-- Instruction: Give every enemy attack three parts: a wind-up of about 0.6 s
-  with its own pose and sound, a fast strike, then a recovery where the
-  enemy is open to attack.
+Every dangerous attack announces itself first. When players get hit, they
+blame their own reaction, and they retry instead of quitting.
+- Recipe: a readable wind-up, about half a second, with a distinct pose.
+  The strike itself may be fast. Then a recovery window, which is the
+  player's opening to answer.
+- Example: Punch-Out!!, where every opponent's body language gives the
+  punch away before it comes.
+- Ruins it: reusing one wind-up animation for two different attacks early
+  in the game, before players have learned to trust the tells.
+- Build instruction: Build every enemy attack in three beats: a wind-up
+  near 0.6 seconds with its own pose and sound, a fast strike, and a
+  recovery during which the enemy is vulnerable.
 
 ## 10. The Power Spike
-Make players feel weak, then let them be unstoppable for a few seconds.
-- Build: build pressure first, let enemies chase the player; flip the roles,
-  what hunted them should now run away; end it on a countdown, warn them
-  before it runs out.
-- Seen in: Pac-Man. One pellet, and the ghosts start running from you.
-- Mistake: handing it out so often that strong becomes normal.
-- Instruction: Add a rare power-up that makes the player unstoppable for 10
-  seconds. Enemies turn and run. Change the music, and flash a warning in
-  the last 3 seconds.
+Let the player feel hunted and outmatched, then briefly hand them total
+dominance.
+- Recipe: apply real pressure first, with enemies actively pursuing.
+  Then reverse the roles so the hunters flee. Signal the ending with a
+  countdown or warning before power runs out.
+- Example: Pac-Man, where one power pellet turns the ghosts into prey.
+- Ruins it: making the spike routine. If unstoppable is the default,
+  nothing feels powerful.
+- Build instruction: Add a rare pickup granting ten seconds of
+  invincibility and offense. Enemies flee while it lasts. Change the
+  music, and warn during the final three seconds.
 
 ## 11. The Comeback
-Help whoever is losing, so everyone believes they can still win.
-- Build: measure the gap (distance, score, or lives); hand out a chance, not
-  a win, the player still has to use it well; fade the help as they catch
-  up, no help once the race is close.
-- Seen in: Mario Kart. Last place gets the best items, first place gets a
-  banana.
-- Mistake: slowing the leader for no visible reason. It feels like cheating.
-- Instruction: Give better items to players who are further behind, based on
-  distance to the leader. Reduce the help as they catch up. Never let it
-  guarantee a win.
+Quietly tilt fortune toward whoever is losing, so a race or match stays
+alive until the end.
+- Recipe: measure the deficit in score, distance, or lives. Award a
+  genuine chance, never a guaranteed result; the trailing player still
+  has to execute. Withdraw the help as the gap closes.
+- Example: Mario Kart, where last place draws the strongest items while
+  the leader draws a banana peel.
+- Ruins it: visibly punishing the leader. Help for the back of the pack
+  reads as fairness; a penalty on the front reads as theft.
+- Build instruction: Scale item quality to distance behind the leader.
+  Taper the assistance as a player catches up. Never let the system hand
+  anyone a win outright.
 
 ## 12. The Closing Space
-Shrink the safe area over time. Players are pushed together and every match
-builds to a finish.
-- Build: start wide, give players time to explore; shrink in steps and
-  announce each one before it moves; end in a tiny space, the last minute
-  should be chaos.
-- Seen in: Fortnite. The storm turns a huge island into one small fight.
-- Mistake: closing so fast that players die to the zone and not to each
-  other.
-- Instruction: Add a safe zone that shrinks in five steps. Show the next zone
-  on the map 30 seconds early. Damage anyone outside, increasing with each
-  step.
+Contract the playable area on a schedule. The field forces encounters,
+and every match converges on a climax.
+- Recipe: open wide and let players roam early. Shrink in announced
+  stages, showing each new boundary before it moves. Finish tiny, so the
+  last minute is crowded and loud.
+- Example: Fortnite, where the storm squeezes a whole island down to a
+  single final fight.
+- Ruins it: shrinking so quickly that the zone, not other players, does
+  most of the killing.
+- Build instruction: Add a safe zone that contracts in five stages.
+  Display the next boundary thirty seconds before it takes effect.
+  Outside damage rises with each stage.
 
 ## 13. So Close
-Show players how near they were when they lost. "Almost" is why they press
-retry.
-- Build: track the progress (distance, boss health, or time); show it when
-  they lose, one bar, one marker, no clutter; mark their best, give them a
-  line to beat.
-- Seen in: Cuphead. When a boss beats you, you see how far you got.
-- Mistake: faking the near miss. Players notice, and they stop trusting you.
-- Instruction: On the lose screen, show one progress bar with where the
-  player died, their best attempt, and the goal. Put the retry button
-  directly under it.
+When a player fails, show them precisely how close they came. Almost is
+the strongest reason to press retry.
+- Recipe: track progress as distance, boss health, or time. On failure,
+  display it as one clean bar or marker, nothing more. Mark their
+  personal best on the same scale so there is a line to chase.
+- Example: Cuphead, where the defeat screen charts how far into the boss
+  fight you got.
+- Ruins it: fabricating the near miss. Players detect it, and the trust
+  loss spreads to everything else the game reports.
+- Build instruction: On the failure screen, show one progress bar with
+  the point of failure, the player's best attempt, and the goal. Place
+  the retry button directly beneath it.
 
 ## 14. Instant Retry
-Put players back in the game in under a second. Hard games stay fun when
-failing is quick.
-- Build: cut every screen, no menu, no loading, no confirm; restart close
-  by, do not make them replay the easy part; reset everything cleanly, same
-  level, same start, every time.
-- Seen in: Super Meat Boy. You are running again before you can get annoyed.
-- Mistake: a slow death animation that nobody can skip.
-- Instruction: When the player dies, restart the attempt in under one second
-  with a single button. Do not reload the scene. Reset positions and state
-  in memory.
+Failure should cost less than a second. Punishing games stay enjoyable
+when restarting is painless.
+- Recipe: no menus, no loading screens, no confirmation dialogs between
+  death and the next attempt. Restart near the challenge, not at the end
+  of a long easy stretch. Reset to an identical starting state every
+  time.
+- Example: Super Meat Boy, where you are moving again before frustration
+  has time to form.
+- Ruins it: an unskippable death animation standing between the player
+  and the retry.
+- Build instruction: Restart the attempt within one second of death on a
+  single input. Reset positions and state in memory instead of reloading
+  the scene.
 
 ## 15. The Surprise Reward
-Keep most rewards small and make a few of them huge. Not knowing is the fun
-part.
-- Build: always give something, an empty chest just feels bad; make the big
-  one rare, start around 1 in 20; build up the reveal, two seconds of
-  suspense before the prize.
-- Seen in: Vampire Survivors. A chest can hold one, three, or five upgrades.
-- Mistake: selling the surprise for real money. That is gambling, not fun.
-- Instruction: Make chests drop a small reward most of the time and a huge
-  one about 5 percent of the time. Guarantee a huge one after 30 chests. Add
-  a short reveal.
+Most rewards are modest; a small share are enormous. The uncertainty
+itself is the entertainment.
+- Recipe: never award nothing; an empty reward feels like an insult.
+  Keep the jackpot rare, around one in twenty. Stretch the reveal with a
+  couple of seconds of buildup.
+- Example: Vampire Survivors, where a chest might contain one upgrade,
+  three, or five.
+- Ruins it: attaching the surprise to real-money purchases. That crosses
+  from game design into gambling.
+- Build instruction: Chests pay a small reward most of the time and a
+  large one about five percent of the time, with a guaranteed large one
+  by the thirtieth chest. Add a brief reveal sequence.
 
 ## 16. Race Your Ghost
-Let players compete with their own best run. The opponent is always exactly
-good enough.
-- Build: record the best run, save position and rotation over time; play it
-  back see-through, it must never block or distract; show the gap live,
-  "0.4 s ahead" is all they need.
-- Seen in: Trackmania. You restart again and again to beat a ghost by a
-  hair.
-- Mistake: only offering the world record. Most players will never get near
-  it.
-- Instruction: Record the player's best run as position and rotation 20
-  times per second. Replay it as a see-through ghost with no collision. Show
-  the time gap live.
+The fairest rival is the player's own best performance, replayed beside
+them.
+- Recipe: record the best run as positions and rotations over time.
+  Render the replay translucent, with no collision and no visual clutter.
+  Show the live time gap; a number like four-tenths ahead is motivation
+  enough.
+- Example: Trackmania, where players restart endlessly to shave a hair
+  off their own ghost.
+- Ruins it: defaulting to the world record. An unreachable ghost teaches
+  nothing and motivates no one.
+- Build instruction: Record the player's best run at twenty samples per
+  second. Replay it as a non-colliding translucent ghost and display the
+  live time difference.
 
 ## 17. The Hidden Shortcut
-Hide a faster way. Finding it makes players feel smarter than the game.
-- Build: leave a small clue, a gap, a coin, a crack in the wall; make it
-  take skill, finding it is step one, using it is step two; let it save real
-  time, it has to be worth telling a friend.
-- Seen in: Super Mario Bros. Run along the ceiling and you find the warp
-  zone.
-- Mistake: hiding it so well that nobody ever finds it.
-- Instruction: Add one hidden shortcut to each level. Hint at it with a
-  small visual clue. It should take skill to use and save 10 to 15 percent
-  of the level time.
+Conceal a faster route. The player who finds it feels cleverer than the
+game, and tells other people.
+- Recipe: plant a whisper of a clue: an odd gap, a stray coin trail, a
+  cracked wall. Require skill twice, once to discover it and once to use
+  it. Make the time saved real.
+- Example: Super Mario Bros., where running along the top of the screen
+  leads to the warp zone.
+- Ruins it: burying it so deep that effectively nobody ever finds it.
+- Build instruction: Hide one shortcut per level and hint at it with a
+  subtle visual cue. It should demand skill to use and cut ten to fifteen
+  percent off the level time.
 
 ## 18. Tension and Release
-Follow every intense moment with a quiet one. Without rest, nothing feels
-intense.
-- Build: plan the peaks, draw the curve before you build the level; give
-  real rest, no enemies, softer music, a nice view; save the highest for
-  last, each peak should beat the one before.
-- Seen in: Left 4 Dead. A hidden director builds the pressure, then lets you
-  breathe.
-- Mistake: constant action. After five minutes it is only noise.
-- Instruction: Pace each level as peaks and rests. After a big fight, give
-  20 to 30 seconds with no enemies and calmer music. Make every new peak
-  harder than the last.
+Alternate intensity with calm. Peaks only register as peaks when valleys
+exist between them.
+- Recipe: sketch the intensity curve before building the level. Make
+  rests genuine: no threats, gentler music, something worth looking at.
+  Escalate across the level so the final peak tops every earlier one.
+- Example: Left 4 Dead, whose AI director deliberately builds pressure
+  and then grants breathing room.
+- Ruins it: unbroken action. Five minutes of maximum intensity flattens
+  into background noise.
+- Build instruction: Pace each level as alternating peaks and rests.
+  After a major fight, allow twenty to thirty seconds free of enemies
+  with calmer music. Each peak should exceed the previous one.
 
 ## 19. Tools That Open the World
-Show players a place they cannot reach yet. Later, give them the tool that
-gets them there.
-- Build: show the locked place early, they need to remember it; give a tool,
-  not a key, it should also be fun everywhere else; lead them back, pass the
-  old spot soon after they get it.
-- Seen in: Metroid. The Morph Ball turns tiny gaps into new paths.
-- Mistake: a tool that works on one door and is never used again.
-- Instruction: Place three areas the player can see but not reach. Later,
-  give them a movement tool that opens all three. The tool must also be
-  useful in normal play.
+Early on, show the player somewhere they cannot reach. Much later, hand
+them the tool that gets them in.
+- Recipe: make the locked area visible and memorable from the start.
+  The reward should be a tool, not a key, and the tool should be fun
+  everywhere, not only at that door. Route the player back past the old
+  spot soon after the tool arrives.
+- Example: Metroid, where the Morph Ball turns narrow gaps into new
+  routes across the whole map.
+- Ruins it: a single-purpose tool used at one door and never again.
+- Build instruction: Place three areas the player can see but not enter.
+  Later grant a movement tool that opens all three, and make that tool
+  valuable in ordinary play as well.
 
 ## 20. Systems That Collide
-Make simple rules that affect each other. Players will invent things you
-never planned.
-- Build: write rules, not scripts ("fire burns grass," everywhere, always);
-  connect every new thing, each should touch at least two others; leave the
-  exploits in, if it is fun and fair, it is a feature.
-- Seen in: Breath of the Wild. Burn the grass, and the rising air lifts your
-  glider.
-- Mistake: blocking every clever solution so only yours works.
-- Instruction: Define global rules between elements: fire burns grass, wind
-  spreads fire, water puts it out. Apply them to every object, the player,
-  and enemies too.
+Write a few simple universal rules and let them interact. Players will
+discover combinations you never designed.
+- Recipe: state rules globally and apply them everywhere, always: fire
+  burns grass, no exceptions by location. Every new element should
+  interact with at least two existing ones. When players find an exploit
+  that is fun and fair, keep it.
+- Example: Breath of the Wild, where burning grass creates an updraft
+  that lifts your glider.
+- Ruins it: patching out every clever solution until only the intended
+  one survives.
+- Build instruction: Define global elemental rules: fire ignites grass,
+  wind spreads fire, water extinguishes it. Apply them uniformly to
+  scenery, enemies, and the player.
 
 ## Using these outside games
-Several mechanics are general engagement design, and Dip's notes from the
-night this was captured:
-- Risk and Reward is an options design rule: a safe default route, a risky
-  route worth about 3x beside it, both visible before the user commits.
-- Press Your Luck is a banking decision. In games, never auto-bank; with
-  real money on the line, the lesson inverts: pre-commit the bank so the
-  feeling cannot override it.
-- Telegraphed Danger is an alert rule: warn before the event, leave an
-  opening after, and the user blames their own timing instead of the system.
-- So Close is an honesty rule: show real progress on a loss, never a
-  manufactured near miss.
-- Race Your Ghost is a benchmarking rule: yesterday's best run, replayed
-  transparently, is the fairest opponent there is.
-- Systems That Collide is a platform rule: simple rules that interact beat
-  special cases, and emergent uses are features when they are fun and fair.
+Most of these mechanics are really principles about motivation and
+feedback, and they transfer to products, dashboards, and workflows:
+- Risk and Reward is a choice-architecture rule: present a safe default
+  route and a visibly riskier route worth about three times more, with
+  both on screen before the user commits.
+- Press Your Luck is a lesson about banking decisions. In a game, never
+  bank for the player. Where real money is involved, invert it:
+  pre-commit the exit so a hot streak cannot talk anyone out of it.
+- Telegraphed Danger is an alerting rule: warn before the event, leave a
+  clear opening to act after it, and users will blame their own timing
+  rather than the system.
+- So Close is an honesty rule: on any failure screen, show genuine
+  progress toward the goal. A manufactured near miss destroys trust in
+  every other number you report.
+- Race Your Ghost is a benchmarking rule: a person's own previous best,
+  shown transparently, is the fairest comparison that exists.
+- Systems That Collide is a platform rule: a handful of simple rules that
+  interact will outperform a thicket of special cases, and the uses
+  people invent on top are features when they are fun and fair.
