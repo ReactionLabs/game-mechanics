@@ -25,5 +25,6 @@ Or copy `skills/game-mechanics/SKILL.md` into your agent's skills folder
 
 ## License
 
-MIT. The underlying mechanic write-ups are @gognaa's; this repo packages
-them as a skill with attribution.
+The mechanic write-ups are (c) @gognaa, all rights reserved by the author,
+reproduced here with attribution; redistribution permission has not been
+verified with the author. The repo packaging itself is MIT. See LICENSE.
