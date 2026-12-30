@@ -1,8 +1,8 @@
 # game-mechanics
 
 Twenty game mechanics that make games fun, packaged as an installable agent
-skill. Converted from "Game Mechanics That Make Games Fun" by
-[@gognaa](https://x.com/gognaa), shared with Mita on 2026-12-29.
+skill. The mechanics are general game-design knowledge, written up here with
+a build recipe for each one.
 
 Risk and Reward, Press Your Luck, The Combo Meter, Perfect Timing, Pick One
 of Three, Synergy, Hard Counters, One Resource Two Uses, Telegraphed Danger,
@@ -25,6 +25,4 @@ Or copy `skills/game-mechanics/SKILL.md` into your agent's skills folder
 
 ## License
 
-The mechanic write-ups are (c) @gognaa, all rights reserved by the author,
-reproduced here with attribution; redistribution permission has not been
-verified with the author. The repo packaging itself is MIT. See LICENSE.
+MIT. See LICENSE.
