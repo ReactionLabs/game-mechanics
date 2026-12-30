@@ -1,3 +1,20 @@
+This repository packages "Game Mechanics That Make Games Fun" by @gognaa
+(https://x.com/gognaa) as an installable agent skill.
+
+CONTENT OWNERSHIP
+The mechanic write-ups (abstracts, build recipes, examples, common
+mistakes, and build instructions in skills/game-mechanics/SKILL.md) are
+the work of @gognaa and remain (c) @gognaa, all rights reserved by the
+author. They are reproduced here with attribution for convenience.
+Attribution is not a license: redistribution rights have not been
+verified with the author, and this file does not grant any rights in
+that content. If you are @gognaa and want this changed or removed,
+open an issue and it will be handled immediately.
+
+PACKAGING LICENSE (MIT)
+The repository packaging itself (structure, README, and the original
+"outside games" notes) is released under the MIT License:
+
 MIT License
 
 Copyright (c) 2026 Tyler Dipolito (ReactionLabs)
@@ -19,6 +36,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-The underlying mechanic write-ups are by @gognaa ("Game Mechanics That Make
-Games Fun") and are packaged here with attribution.
